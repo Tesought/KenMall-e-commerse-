@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --color-primary: #f57224;
+  --color-bg-page: #f4f4f4;
+  --color-text-main: #212121;
+  --color-text-muted: #757575;
+  --color-border-theme: #e0e0e0;
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-bg-page text-text-main text-[14px];
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
